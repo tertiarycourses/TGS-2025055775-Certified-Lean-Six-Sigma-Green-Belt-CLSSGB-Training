@@ -9,7 +9,7 @@ Lead a Lean Six Sigma improvement project end to end — define and charter it, 
 | Duration | 4 days / 32 hours (plus a 2-hour assessment) |
 | Skills Framework | Quality Process Control (ELE-QUA-5006-1.1) |
 | Registration | [View course details and register](https://www.tertiarycourses.com.sg/wsq-certified-lean-six-sigma-green-belt-clssgb-training.html) |
-| Funding | Up to 90% (WSQ 70-90% for eligible companies and Singaporeans/PRs). Eligibility and terms apply — see the course page. |
+| Funding | Up to 70% WSQ course-fee funding for eligible Singaporeans and PRs (50% baseline; 70% for SMEs and the Mid-Career Enhanced Subsidy). Eligibility and terms apply — see the course page. |
 | Courseware version | v5 (23 September 2026) |
 
 ---
